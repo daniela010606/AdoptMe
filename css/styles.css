@@ -360,6 +360,16 @@ button:focus-visible,
     outline-offset: 3px;
 }
 
+/* ---------------- cat story toggle ---------------- */
+
+.story-collapsed .cat-story {
+    display: none;
+}
+
+.story-button[hidden] {
+    display: none;
+}
+
 /* ---------------- contact form ---------------- */
 
 form {
