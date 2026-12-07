@@ -17,5 +17,14 @@ The target audience are people interested in adopting rescued cats or learning m
 •	SEO 
 •	Open Graph metadata.
 
+- How to run it locally:
+1. Go to the GitHub repository.
+2. Click on the green "Code" button.
+3. Select "Download ZIP".
+4. Extract the ZIP file.
+5. Open the project folder.
+6. Open the index.html file in your web browser.
+7. Navigate the website.
+
 -Author: 
 Daniela Asencio
